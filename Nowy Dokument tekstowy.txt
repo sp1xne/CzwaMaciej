@@ -1,1 +1,14 @@
 Hej !!!!!
+
+
+Utwórz domenę szkola.local, a następnie:
+- Utwórz jednostki organizacyjne „Uczniowie” i „Nauczyciele”.
+- Utwórz użytkownika o loginie jkowalski.
+- Umieść użytkownika w jednostce „Uczniowie”.
+- Wymuś zmianę hasła przy pierwszym logowaniu.
+- Dołącz komputer kliencki do domeny.
+- Zaloguj się na utworzone konto domenowe.
+- Utwórz zasadę GPO blokującą dostęp uczniom do Panelu sterowania.
+5. Pytania problemowe – dla ucznia na ocenę 5 lub 6
+1. Komputer kliencki ma dostęp do sieci, ale nie może dołączyć do domeny. Jakie mogą być przyczyny?
+2. Użytkownik domenowy nie może się zalogować pomimo podania popr
